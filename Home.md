@@ -66,9 +66,8 @@
 
 Ссылка на dockerhub: https://hub.docker.com/r/pashap2000/new
 
-[Документация](https://github.com/Kirillgh/TMP/tree/develop/docs) 
+[Документация по проекту](https://github.com/Kirillgh/TMP/tree/develop/docs) 
 
-Ссылка на документацию: https://github.com/Kirillgh/TMP/tree/develop/docs
 
 | ФИО            | Имя пользователя | Почта                    | Роль              |
 |----------------|------------------|--------------------------|-------------------|
