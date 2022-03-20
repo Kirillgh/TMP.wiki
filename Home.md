@@ -64,7 +64,7 @@
 
 ## 3. Ссылки и контакты
 
-[Dockerhub] (https://hub.docker.com/r/pashap2000/new)
+[Dockerhub](https://hub.docker.com/r/pashap2000/new)
 
 [Документация по проекту](https://github.com/Kirillgh/TMP/tree/develop/docs) 
 
